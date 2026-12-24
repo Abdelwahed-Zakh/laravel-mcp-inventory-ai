@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+/auth.json
+/storage/*.key
+
+# Dependencies
+/vendor
+/node_modules
+
+# Database dumps (SQLite files are ignored in database/.gitignore)
+*.sql
+*.sql.gz
+
+# Logs and generated files (storage/ and bootstrap/cache/ have their own .gitignore)
+*.log
+/public/storage
+
+# IDE and OS files
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.DS_Store
+Thumbs.db
